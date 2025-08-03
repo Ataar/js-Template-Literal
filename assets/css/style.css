@@ -24,6 +24,15 @@ body::before {
   z-index: -1;
 }
 
+.text
+{
+    text-align: center;
+    font-size: 25px;
+    font-family: georgia;
+    font-weight: bold;
+    color: white;
+}
+
 .col-4
 {
     margin: 5px 0;
